@@ -1,9 +1,7 @@
-# Дампы трафика — не заливать в репо
 *.pcap
 *.pcapng
 *.cap
 
-# Python
 __pycache__/
 *.py[cod]
 *.pyo
@@ -13,19 +11,19 @@ dist/
 build/
 .eggs/
 
-# Виртуальное окружение
+
 venv/
 .venv/
 env/
 
-# IDE
+
 .idea/
 .vscode/
 *.swp
 *.swo
 
-# macOS
+
 .DS_Store
 
-# Логи
+
 *.log
