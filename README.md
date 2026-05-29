@@ -51,6 +51,13 @@ packetcheck.py — анализ capture.pcap
 - Python 3.6+
 - scapy
 
+
+## TODO
+- Детект TLS трафика по сигнатуре
+- Детект фрагментационных атак (Teardrop)
+- Детект NTP amplification
+- Экспорт отчёта в JSON
+
 ## Тестовые pcap файлы
 
 Скачать готовые дампы с атаками: [Wireshark SampleCaptures](https://wiki.wireshark.org/SampleCaptures)
